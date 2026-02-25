@@ -1,0 +1,14 @@
+D:\UniveroDarbai\OptimizavimoMetodai\lab1\main\obj\Debug\net10.0\Main.GeneratedMSBuildEditorConfig.editorconfig
+D:\UniveroDarbai\OptimizavimoMetodai\lab1\main\obj\Debug\net10.0\Main.AssemblyInfoInputs.cache
+D:\UniveroDarbai\OptimizavimoMetodai\lab1\main\obj\Debug\net10.0\Main.AssemblyInfo.cs
+D:\UniveroDarbai\OptimizavimoMetodai\lab1\main\obj\Debug\net10.0\Main.csproj.CoreCompileInputs.cache
+D:\UniveroDarbai\OptimizavimoMetodai\lab1\main\bin\Debug\net10.0\Main.exe
+D:\UniveroDarbai\OptimizavimoMetodai\lab1\main\bin\Debug\net10.0\Main.deps.json
+D:\UniveroDarbai\OptimizavimoMetodai\lab1\main\bin\Debug\net10.0\Main.runtimeconfig.json
+D:\UniveroDarbai\OptimizavimoMetodai\lab1\main\bin\Debug\net10.0\Main.dll
+D:\UniveroDarbai\OptimizavimoMetodai\lab1\main\bin\Debug\net10.0\Main.pdb
+D:\UniveroDarbai\OptimizavimoMetodai\lab1\main\obj\Debug\net10.0\Main.dll
+D:\UniveroDarbai\OptimizavimoMetodai\lab1\main\obj\Debug\net10.0\refint\Main.dll
+D:\UniveroDarbai\OptimizavimoMetodai\lab1\main\obj\Debug\net10.0\Main.pdb
+D:\UniveroDarbai\OptimizavimoMetodai\lab1\main\obj\Debug\net10.0\Main.genruntimeconfig.cache
+D:\UniveroDarbai\OptimizavimoMetodai\lab1\main\obj\Debug\net10.0\ref\Main.dll
